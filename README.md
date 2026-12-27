@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # Infinix Hot 11 2022 (X675 / UMS512 A/B) — Linux Unbrick & Backup Toolkit
 
 > **Native Linux guide and interactive toolkit** to recover from bootloops, dump stock A/B partitions, and manage bootloader operations on the **Infinix Hot 11 2022 (`X675`)** powered by the **Unisoc `ums512` (T700)** SoC — without Windows or 4GB+ stock `.pac` ROMs.
