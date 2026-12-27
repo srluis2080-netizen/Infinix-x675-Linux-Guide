@@ -1,0 +1,10 @@
+boot_a
+boot_b
+vbmeta_b
+*.img
+*.bin
+*.zip
+*.xml
+pgpt
+spd_dump
+src/
