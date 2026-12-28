@@ -1,6 +1,6 @@
 # Infinix Hot 11 2022 (X675 / UMS512 A/B) — Linux Unbrick & Backup Toolkit
 
-> Native Linux guide and interactive Bash toolkit to dump stock A/B partitions, recover from `boot`/`vbmeta` bootloops, and prepare critical pre-unlock backups on the Infinix Hot 11 2022 (`X675`) powered by the Unisoc `ums512` (T700) SoC — without Windows or 4GB+ stock `.pac` ROMs.
+> Native Linux guide and interactive Bash toolkit to dump stock A/B partitions, recover from `boot`/`vbmeta` bootloops, and prepare critical pre-unlock backups on the Infinix Hot 11 2022 (`X675`) powered by the Unisoc `ums512` (T610) SoC — without Windows or 4GB+ stock `.pac` ROMs.
 
 > Status: Experimental / Work in Progress. Compilation, automated asset download, menu flow, and `spd_dump` launch are verified on Linux (CachyOS). Physical BROM/FDL read/write cycles on the updated script remain pending full community confirmation. Always start with read-only backups.
 
