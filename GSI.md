@@ -10,10 +10,10 @@
 
 ## Comparison Summary
 
-| GSI / Base | Power & Doze | Wi-Fi + BT Coexistence | 3.5 mm Jack | Notes |
-| :--- | :--- | :--- | :--- | :--- |
-| LineageOS (19.x / `a64_bvN`) | High drain; no deep doze noted | Severe drop (\~10–15 Mbps down to \~700 kbps–1 Mbps with BT audio) | Dual output (headphones + speaker) | Needs re-test / vendor-side checks |
-| crDroid (8.13 / `arm64_bvN`) | Deep doze achieved with **Enable handwave gesture** | No severe drop with Wi-Fi + BT enabled | Dual output (headphones + speaker) | Better baseline than LineageOS report |
+| GSI / Base | Power & Doze | Wi-Fi + BT Coexistence | 3.5 mm Jack | Camera | Fingerprint | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| LineageOS (19.x / `arm64_bvN`) | High drain; no deep doze noted | Severe drop (\~10–15 Mbps down to \~700 kbps–1 Mbps with BT audio) | Dual output (headphones + speaker) | No noticeable quality loss vs. stock | Works correctly (rear sensor recognized despite GSI targeting rear-mounted layouts) | Needs re-test / vendor-side checks |
+| crDroid (8.13 / `arm64_bvN`) | Deep doze achieved with **Enable handwave gesture** | No severe drop with Wi-Fi + BT enabled | Dual output (headphones + speaker) | No noticeable quality loss vs. stock | Works correctly (rear sensor recognized despite GSI targeting rear-mounted layouts) | Better baseline than LineageOS report |
 
 ## Pre-Customization Checklist (crDroid / Phh Treble)
 
@@ -36,3 +36,8 @@ Before theming or heavy setup:
 
 * **3.5 mm audio jack:** Simultaneous playback on headphones and speaker occurred on both GSIs, pointing to a **vendor** routing/HAL issue rather than a single GSI build.
 * **AVB / `vbmeta`:** Avoid flashing a blank `vbmeta` (`--flag 3`) without accounting for the 14 chained descriptors; mismatched `vbmeta` causes bootloops.
+
+## Open Questions / Unexplained Behavior
+
+* **Wi-Fi + BT coexistence differs between GSIs on the same stock vendor partition.** Normally this kind of radio coexistence issue is governed by the manufacturer's Wi-Fi/BT firmware blob, so it would be expected to behave the same regardless of GSI. That LineageOS shows a severe throughput drop while crDroid does not suggests something in each ROM's connectivity stack (framework-level coexistence parameters, driver version bundled with the build) also plays a role, not just the vendor partition alone. Flagged here as an open question rather than a settled vendor bug — community input welcome.
+* **Stock base is Android 11 / XOS 7.6, but both tested GSIs are Android 12.** The vendor partition appears to only partially align with what API 31+ GSIs expect, which may explain the shared 3.5 mm jack dual-output behavior across both builds. Worth testing an Android 11-based GSI as a control to confirm whether this is specific to the vendor's API 31+ HAL support rather than a GSI-side issue.
