@@ -4,7 +4,7 @@
 
 ## Reference Builds Mentioned
 
-* **LineageOS (`a64_bvN`, Android 12 / 19.x note):** `https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/lineage-19.1-20250606-UNOFFICIAL-arm64_bvN.img.gz/download`
+* **LineageOS (`arm64_bvN`, Android 12 / 19.x note):** `https://sourceforge.net/projects/andyyan-gsi/files/lineage-19.x/lineage-19.1-20250606-UNOFFICIAL-arm64_bvN.img.gz/download`
 * **crDroid (`arm64_bvN`, Android 12.1 / 8.13):** `https://sourceforge.net/projects/gsi-projects/files/A12.1/crDroid-8.10/v-8.13/21012023/crDroid-8.13-arm64_bvN-Unofficial.img.xz/download`
 * **phh-treble:** Used as architectural/Treble reference for `arm64` A/B behavior.
 
